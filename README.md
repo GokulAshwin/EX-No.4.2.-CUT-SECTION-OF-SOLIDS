@@ -1,50 +1,47 @@
-# EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
+# EX No. 4.2 – Cut Section of Solids
 
-## AIM: 
-To create the solid model from given drawing and section the solid model
+## AIM:
+To sketch the given drawing with dimensions using Fusion 360 tool.
 
-## REQUIREMENTS: 
-1. Autodesk fusion 360
+## REQUIREMENTS:
+1. Autodesk Fusion 360
 2. Windows 10
-3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+3. 16GB of RAM (integrated graphics recommend 2 GB or more)
+4. 2.5 Mbps or faster download; 500 Kbps or faster upload
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1. First, click on **Create Sketch** and select the **Front Plane**.
+2. Under **Document Settings**, click on **Units** and change the unit from **mm to m**.
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+<img width="210" height="90" alt="01_document_settings" src="https://github.com/user-attachments/assets/08741071-2f98-4f61-a32c-81f92f56b89a" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
+3. Create the half-profile of the glass using the overall height **3.520**, base length **1.366**, base thickness **0.148**, stem height **1.501**, and stem thickness **0.123**.
+4. Draw the curved bowl profile with an inner radius **R2.113**, outer radius **R2.261**, and wall thickness **0.148**. Maintain the horizontal reference distance **0.721** and vertical reference distance **1.986**.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+<img width="355" height="478" alt="02_dimensioned_half_profile" src="https://github.com/user-attachments/assets/084705dd-b2e0-4bea-b4e7-52cf22eb3589" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+5. Construct a vertical construction line through the centre to use it as the axis of revolution.
 
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
+<img width="265" height="377" alt="03_revolve_profile" src="https://github.com/user-attachments/assets/a9d2482d-de78-4ade-9af2-5196b38bb273" />
 
-7.Use extrude option to convert 3D model from sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
+6. After completing the sketch, click on **Finish Sketch**.
+7. Select **Revolve**, choose the glass profile and vertical construction line as the axis, and set the angle to **360°** to create the glass structure.
 
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
+## SKETCHES:
 
-## INPUT:
+<img width="382" height="448" alt="04_finished_glass_model" src="https://github.com/user-attachments/assets/bdba49bb-8cdf-4622-a364-0114b2ae9d6f" />
 
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
 
+<img width="1078" height="762" alt="05_technical_drawing" src="https://github.com/user-attachments/assets/55d4c83f-11e1-447d-a3c0-b8c76314a543" />
+
+
+<img width="1702" height="522" alt="06_drawing_title_block" src="https://github.com/user-attachments/assets/c0e9ac4c-548a-4482-91f0-f257d167e771" />
+
 
 ## RESULT:
-Thus, the cut section for solid model is created.
-
-
+Thus the given sketch is drawn and drafted using the Fusion 360 tool.
